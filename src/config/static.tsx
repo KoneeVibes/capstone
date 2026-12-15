@@ -449,6 +449,40 @@ export const privacyPolicy = {
 					"By using our Services, you acknowledge that you have read and understood this Privacy Policy. Where applicable law requires your consent for a particular processing activity, we will obtain that consent.",
 				],
 			},
+			5: {
+				type: "Typography",
+				content: [
+					{
+						text: "1.1 Eligibility:",
+						highlight: true,
+						color: "var(--primary-color-variant--XIII)",
+					},
+				],
+			},
+			6: {
+				type: "Typography",
+				content: [
+					"The Platform and Services are available only to persons who are at least 18 years old and who have the legal capacity to enter into a binding contract. By creating an Account or ordering a Service you confirm that you meet those requirements.",
+				],
+			},
+			7: {
+				type: "Typography",
+				content: [
+					"Where you use the Platform on behalf of a company or other organisation, you confirm that you are authorised to bind that organisation to these Terms.",
+				],
+			},
+			8: {
+				type: "Typography",
+				content: [
+					"Capstone does not knowingly provide the Services to anyone under 18, and may suspend or close an Account where it becomes aware that this requirement is not met.",
+				],
+			},
+			9: {
+				type: "Typography",
+				content: [
+					"Capstone does not knowingly provide the Services to anyone under 18, and may suspend or close an Account where it becomes aware that this requirement is not met.",
+				],
+			},
 		},
 	},
 	2: {
@@ -1288,10 +1322,44 @@ export const privacyPolicy = {
 			13: {
 				type: "Typography",
 				content: [
-					"We may need to request additional information from you to verify your identity before responding to certain requests. This is intended to prevent unauthorised disclosure of personal data.",
+					{
+						text: "11.1 Deleting Your Account:",
+						highlight: true,
+						color: "var(--primary-color-variant--XIII)",
+					},
 				],
 			},
 			14: {
+				type: "Typography",
+				content: [
+					"If you hold a registered client account, you may delete it yourself at any time from the mobile application: open the Profile tab and select Delete account. Deleting your account permanently removes the account, its one-time password records and your search history.",
+				],
+			},
+			15: {
+				type: "Typography",
+				content: [
+					"Cases, invoices and disputes already on record are retained, because we are required to keep records of services performed and payments received; they are retained in accordance with Section 10.",
+				],
+			},
+			16: {
+				type: "Typography",
+				content: [
+					'You may also request deletion of your account, or of personal data we hold about you, by emailing info@capstoneglobalhq.com with the subject "Account deletion". We will respond within the timeframe required by applicable law.',
+				],
+			},
+			17: {
+				type: "Typography",
+				content: [
+					"Staff accounts are created and removed by Capstone's administrators rather than by the account holder. If you are a member of staff, contact your administrator or email us using the address above.",
+				],
+			},
+			18: {
+				type: "Typography",
+				content: [
+					"We may need to request additional information from you to verify your identity before responding to certain requests. This is intended to prevent unauthorised disclosure of personal data.",
+				],
+			},
+			19: {
 				type: "Typography",
 				content: [
 					"We will respond to valid requests within the timeframe required by applicable law.",
@@ -1367,13 +1435,13 @@ export const privacyPolicy = {
 			1: {
 				type: "Typography",
 				content: [
-					"Our Services are intended for persons who are legally capable of entering into the relevant transactions and agreements.",
+					"Our Services are intended only for persons who are at least 18 years old and legally capable of entering into the relevant transactions and agreements. They are not directed at children, and we do not knowingly collect personal data from anyone under 18.",
 				],
 			},
 			2: {
 				type: "Typography",
 				content: [
-					"We do not knowingly collect personal data from children in circumstances where such collection is prohibited by applicable law.",
+					"If we become aware that we hold personal data belonging to a person under 18, we will delete it without undue delay.",
 				],
 			},
 			3: {
@@ -1600,6 +1668,27 @@ export const privacyPolicy = {
 						color: "var(--dark-color-variant-XXXVIII)",
 					},
 					" November, 2026",
+				],
+			},
+		},
+	},
+	23: {
+		title: "Suspension and Termination",
+		body: {
+			1: {
+				type: "Typography",
+				content: [
+					{
+						text: "23.1 Closing your account:",
+						highlight: true,
+						color: "var(--primary-color-variant--XIII)",
+					},
+				],
+			},
+			2: {
+				type: "Typography",
+				content: [
+					"A registered client may delete their Account at any time from the mobile application, under Profile → Delete account, or by emailing info@capstoneglobalhq.com. Deletion permanently removes the Account, its one-time password records and the User's search history. Cases, invoices and disputes already on record are retained as described in the Privacy Policy, and deletion does not affect any fee already incurred or any Service already performed. Staff accounts are created and removed by Capstone's administrators.",
 				],
 			},
 		},
